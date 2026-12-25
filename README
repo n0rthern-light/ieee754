@@ -1,0 +1,4 @@
+$ cc ieee754.c -o ieee754 && ./ieee754
+original: 3.141593
+sign: 0, exp: 128, mant: 4788187
+decoded: 3.141593
